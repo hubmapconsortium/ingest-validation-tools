@@ -575,10 +575,7 @@ class Upload:
             )
 
     def _check_orcid(self, field: str, value: str):
-        if field == "orcid":
-            url = "https://pub.orcid.org/v3.0/expanded-search/"
-        else:
-            url = "https://pub.orcid.org/v3.0/expanded-search/"
+        url = "https://pub.orcid.org/v3.0/expanded-search/"
         headers = {"Accept": "application/json"}
         response = requests.get(url, headers=headers, params={"q": f"orcid:{value}"})
         num_found = response.json().get("num-found")

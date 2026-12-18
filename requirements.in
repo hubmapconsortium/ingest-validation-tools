@@ -11,4 +11,4 @@ frictionless==4.40.11
 petl==1.7.8  # frictionless req
 six==1.17.0
 tableschema-to-template==0.0.13
-urllib3==2.7.0
+urllib3==2.8.0
