@@ -14,6 +14,7 @@
 - Implement VCR response cleaning
 - Bump packages to address security vulnerabilities
 - Refactor read_rows
+- Requirements update (petl==1.7.8)
 
 ## v1.1.11
 
