@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.1.12 (in progress)
+## v1.1.12
 
 - Update harmonized specification links for docs site harmonization
 - Add harmonized links for sample subtypes (`/metadata/sample/`)
