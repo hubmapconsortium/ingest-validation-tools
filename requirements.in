@@ -4,7 +4,7 @@
 # shared by ingest-pipeline (match version)
 jsonschema==4.23.0
 PyYAML==6.0.2
-requests==2.32.3
+requests==2.33.0
 
 # ivt-only
 frictionless==4.40.11
