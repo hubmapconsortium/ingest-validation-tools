@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.13 (in progress)
+
+- Requirements update (bump petl, urllib3, setuptools)
+
 ## v1.1.12
 
 - Update harmonized specification links for docs site harmonization
