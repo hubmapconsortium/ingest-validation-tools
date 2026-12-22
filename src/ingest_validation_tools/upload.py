@@ -187,6 +187,7 @@ class Upload:
             Path(path): self.get_schema_from_path(Path(path))
             for path in (tsv_paths if tsv_paths else self.directory_path.glob(f"*{TSV_SUFFIX}"))
         }
+        logging.info(f"Unsorted TSV paths: {unsorted_tsv_paths}")
 
         self.dataset_metadata = {
             k: unsorted_tsv_paths[k] for k in sorted(unsorted_tsv_paths.keys())
@@ -254,8 +255,10 @@ class Upload:
                     f"Empty columns: {', '.join([str(i) for i in empty])}"
                 )
             if not schema_version.is_cedar:
-                logging.info(f"""TSV {tsv_path} does not contain a metadata_schema_id,
-                    sending for local validation""")
+                logging.info(
+                    f"""TSV {tsv_path} does not contain a metadata_schema_id,
+                    sending for local validation"""
+                )
                 self._local_validation(tsv_path, schema_version)
             elif not self.offline_only:
                 self._online_checks(tsv_path, schema_version)
